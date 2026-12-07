@@ -35,54 +35,54 @@ git log отображает коммит с README
 ### 6. Как сейчас выглядит git status?
 После добавления файла sort.c в область stage он стал отображаться как новый файл
 
-![git status](img/9lab6.img)
+![git status](img/9lab6.png)
 
 ### 7. Закоммичу файл в репозиторий
 
-![git status](img/9lab7.img)
+![git status](img/9lab7.png)
 
 ### 8. Как сейчас выглядит git status?
 Теперь ветка опережает "origin/main" на 1 коммит
 
-![git status](img/9lab8.img)
+![git status](img/9lab8.png)
 
 ### 9. Добавлю комментарий с любым текстом в этот же файл
 
-![git status](img/9lab9.img)
+![git status](img/9lab9.png)
 
 ### 10. Как сейчас выглядит git status?
 Файл sort.c теперь отображается в измененных файлах
  
-![git status](img/9lab10.img)
+![git status](img/9lab10.png)
 
 ### 11. Добавлю (add) изменение файла
 
-![git status](img/9lab11.img)
+![git status](img/9lab11.png)
 
 ### 12. Как сейчас выглядит git status?
 Файл sort.c отображается в изменениях, которые будут внесены в следующий коммит
 
-![git status](img/9lab12.img)
+![git status](img/9lab12.png)
 
 ### 13. Изменю файл еще раз (можно добавить еще комментарий или убрать старый)
 
-![git status](img/9lab13.img)
+![git status](img/9lab13.png)
 
 ### 14. Сделаю коммит
 
-![git status](img/9lab14.img)
+![git status](img/9lab14.png)
 
 ### 15. Как сейчас выглядит status? Журнал (log)?
 Теперь ветка опережает "origin/main" на 2 коммита
 Файл sort.c по-прежнему остается в измененных
 
-![git status](img/9lab15.img)
+![git status](img/9lab15.png)
 
 ### 16. Добавьте в stage и закоммитьте последнее изменение
 Теперь ветка опережает "origin/main" на 3 коммита
 
-![git status](img/9lab16.img)
+![git status](img/9lab16.png)
 
 ### 17. Запушим на удаленный репо (git push)
 
-![git status](img/9lab17.img)
+![git status](img/9lab17.png)
