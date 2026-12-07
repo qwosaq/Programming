@@ -7,3 +7,4 @@ void bubble_sort(int arr[], int n) {
                 arr[j + 1] = t;
             }
 }
+// Function: bubble sort
