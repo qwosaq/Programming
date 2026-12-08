@@ -86,3 +86,72 @@ git log отображает коммит с README
 ### 17. Запушим на удаленный репо (git push)
 
 ![git status](img/9lab17.png)
+
+### Ветки
+
+### 1. Используйте git branch mybranch (или git checkout -b mybranch), чтобы создать новую ветку с именем mybranch
+
+![git status](img/9br1.png)
+
+### 2. Снова использую git branch, чтобы увидеть новую созданную ветку
+
+![git status](img/9br2.png)
+
+### 3. Использую git switch mybranch (или git checkout mybranch), чтобы переключиться на новую ветку
+### 4. Как изменяется вывод git status при переключении между master и новой веткой, которую вы создали?
+Для main git пишет, что ветка соответствует origin/main, у mybranch такой строки нет
+
+![git status](img/9br3and4.png)
+
+### 5. Убеждаюсь, что вы находитесь на своей ветке mybranch, прежде чемпродолжить
+
+![git status](img/9br.png)
+
+### 6. Создам файл с именем file1.txt и своим именем
+
+![git status](img/9br.png)
+
+### 7. Добавлю файл и закоммичу это изменение
+
+![git status](img/9br.png)
+
+### 8. Используйте git log --oneline --graph, чтобы увидеть, что ветка указывает на новый коммит
+
+![git status](img/9br.png)
+
+### 9. Вернусь к ветке с именем master
+
+![git status](img/9br.png)
+
+
+### 10. Использую git log --oneline --graph, что изменилось?
+Нового коммитабольше нет, т.к. main еще не знает о file1.txt
+
+![git status](img/9br.png)
+
+### 11. Создам новый файл с именем file2.txt и закоммичу его
+
+![git status](img/9br.png)
+
+### 12. Использую git log --oneline --graph --all, чтобы увидеть, что ветка указывает на новый коммит, и что теперь у двух веток разные коммиты
+
+![git status](img/9br.png)
+
+### 13. Переключусь на ветку mybranch
+
+![git status](img/9br.png)
+
+### 14. file2.txt пропал
+
+![git status](img/9br.png)
+
+### 15.Использую git diff mybranch master, чтобы увидеть разницу междудвумя ветками
+
+![git status](img/9br.png)
+
+### 16. Добавить текстовый документ со скриншотами в ветку mybranch. Закоммитить и запушить на удаленный репо ветку mybranch (git push -u origin mybranch)
+
+
+
+### 17. Убедиться, что в github.com две ветки master и mybranch. Не забыть запушить изменения master ветки в master
+
