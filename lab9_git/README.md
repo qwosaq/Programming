@@ -29,7 +29,7 @@ git log отображает коммит с README
 ![git status](img/9lab4.png)
 
 ### 5. Добавлю файл в область stage (add)
-![git status](img/9br.png)
+
 ![git status](img/9lab5.png)
 
 ### 6. Как сейчас выглядит git status?
@@ -105,53 +105,54 @@ git log отображает коммит с README
 
 ### 5. Убеждаюсь, что вы находитесь на своей ветке mybranch, прежде чемпродолжить
 
-![git status](img/9br.png)
+![git status](img/9br4.png)
 
 ### 6. Создам файл с именем file1.txt и своим именем
 
-![git status](img/9br.png)
+![git status](img/9br6.png)
 
 ### 7. Добавлю файл и закоммичу это изменение
 
-![git status](img/9br.png)
+![git status](img/9br7.png)
 
 ### 8. Используйте git log --oneline --graph, чтобы увидеть, что ветка указывает на новый коммит
 
-![git status](img/9br.png)
+![git status](img/9br8.png)
 
 ### 9. Вернусь к ветке с именем master
 
-![git status](img/9br.png)
+![git status](img/9br9.png)
 
 
 ### 10. Использую git log --oneline --graph, что изменилось?
 Нового коммитабольше нет, т.к. main еще не знает о file1.txt
 
-![git status](img/9br.png)
+![git status](img/9br10.png)
 
 ### 11. Создам новый файл с именем file2.txt и закоммичу его
 
-![git status](img/9br.png)
+![git status](img/9br11.png)
 
 ### 12. Использую git log --oneline --graph --all, чтобы увидеть, что ветка указывает на новый коммит, и что теперь у двух веток разные коммиты
 
-![git status](img/9br.png)
+![git status](img/9br12.png)
 
 ### 13. Переключусь на ветку mybranch
 
-![git status](img/9br.png)
+![git status](img/9br13.png)
 
 ### 14. file2.txt пропал
 
-![git status](img/9br.png)
+![git status](img/9br14.png)
 
 ### 15.Использую git diff mybranch master, чтобы увидеть разницу междудвумя ветками
 
-![git status](img/9br.png)
+![git status](img/9br15.png)
 
 ### 16. Добавить текстовый документ со скриншотами в ветку mybranch. Закоммитить и запушить на удаленный репо ветку mybranch (git push -u origin mybranch)
 
-
+![git status](img/9br16.png)
 
 ### 17. Убедиться, что в github.com две ветки master и mybranch. Не забыть запушить изменения master ветки в master
 
+![git status](img/9br17.png)
