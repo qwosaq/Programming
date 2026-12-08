@@ -29,7 +29,7 @@ git log отображает коммит с README
 ![git status](img/9lab4.png)
 
 ### 5. Добавлю файл в область stage (add)
-
+![git status](img/9br.png)
 ![git status](img/9lab5.png)
 
 ### 6. Как сейчас выглядит git status?
